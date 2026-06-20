@@ -1,0 +1,133 @@
+body{
+    margin: 00;
+}
+.parent{
+  display: flex;
+   background-color:rgb(1, 1, 73);
+   height: 75px;
+   margin-top: 12px;
+
+}
+.logoandimage{
+   display: flex;
+   justify-content: space-around;
+   align-items: center;
+   width:600px;
+}
+.logo img{
+   border-radius: 50%;
+    height:70px;
+}
+.nevbaar{
+   display: flex;
+   gap:12px;
+}
+.nevbaar a{
+  font-size:28px ;
+  color:white ;
+  text-decoration: none;
+}
+.nevbaar a:hover{
+ color:rgb(255, 255, 2) ;
+ text-decoration: underline;
+}
+
+.Delivery{
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   width:450px;
+   gap:10px
+}
+.pickup{
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   background-color:rgb(6, 192, 6);
+   font-size:24px;
+   width: 160px;
+   height: 50px;
+   border-radius:15px;
+}
+.pickup a{
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   color: white;
+   text-decoration: none;
+}
+.pickup a:hover{
+   text-decoration:underline;
+}
+
+.delivery{
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   background-color: rgb(202, 9, 48);
+   font-size:24px;
+   width: 160px;
+   height:50px;
+   border-radius:15px;
+  
+}
+.delivery a{
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   color: white;
+   text-decoration: none;
+}
+.delivery a:hover{
+   text-decoration:underline;
+}
+
+.input{
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   gap: 10px;
+}
+.btnbtn-outline-success{
+   width: 115px;
+   height:38px;
+   font-size:18px;
+   border-radius: 15%;
+}
+.order{
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   border-radius: 50px;
+   background-color: rgb(214, 11, 140);
+   
+}
+.order a{
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   color:white ;
+   font-size:22px;
+   height: 44px;
+   width: 150px;
+   text-decoration: none;
+}
+.carousel-inner{
+   margin-top: 20px;
+   margin-bottom: 20px;
+}
+.parents{
+   display: flex;
+   justify-content: center;
+   height: 450px;
+   width: 100%;
+   gap: 20px;
+   margin: 50px 20px;
+}
+.card{
+   height: 450px;
+   width: 100%;
+}
+.card img{
+   height: 100%;
+}
