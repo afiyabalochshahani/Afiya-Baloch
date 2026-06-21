@@ -1,5 +1,6 @@
 body{
     margin: 00;
+    background-color: rgb(207, 200, 200);
 }
 .parent{
   display: flex;
@@ -81,7 +82,7 @@ body{
 .delivery a:hover{
    text-decoration:underline;
 }
-
+ 
 .input{
    display: flex;
    justify-content: center;
@@ -100,6 +101,7 @@ body{
    justify-content: center;
    border-radius: 50px;
    background-color: rgb(214, 11, 140);
+   height:45px;
    
 }
 .order a{
@@ -108,7 +110,7 @@ body{
    align-items: center;
    color:white ;
    font-size:22px;
-   height: 44px;
+   height:35px;
    width: 150px;
    text-decoration: none;
 }
@@ -116,6 +118,86 @@ body{
    margin-top: 20px;
    margin-bottom: 20px;
 }
+.paragraph{
+   display:flex;
+}
+.description{
+ background-color:white;
+ padding-left: 20px;
+}
+.description h1{
+   color: rgb(2, 2, 73);
+   font-size:80px;
+  }
+.description p{
+   color: rgb(2, 2, 73);
+   font-size:20px;
+  }
+  .description h3{
+   color: rgb(2, 2, 73);
+  }
+  .description h6{
+   color: rgb(2, 2, 73);
+   font-size: 20px;
+  }
+.description a{
+   color: white;
+   background-color: rgb(8, 8, 100);
+   font-size:28px;
+   text-decoration: none;
+   border-radius: 50px;
+   padding: 7px 15px;
+  }
+
+.other{
+   background-color:white;
+}
+.image{
+   display: flex;
+   justify-content: end;
+   gap: 20px;
+   height:350px;
+   margin-bottom: 20px;
+}
+.image1{
+   width:350px;
+}
+.image1 img{
+   border-radius:5%;
+   height:100%;
+    width:350px;
+}
+.image2{
+   width:350px;
+}
+.image2 img{
+   border-radius:5%;
+   height:100%;
+    width:350px;
+}
+.image3{
+   display: flex;
+   justify-content:end;
+   gap: 20px;
+   height:350px;
+}
+.image4{
+   width:350px;
+}
+.image4 img{
+   border-radius:5%;
+   height:100%;
+    width:350px;
+}
+.image5{
+   width:350px;
+}
+.image5 img{
+   border-radius:5%;
+   height:100%;
+    width:350px;
+}
+
 .parents{
    display: flex;
    justify-content: center;
